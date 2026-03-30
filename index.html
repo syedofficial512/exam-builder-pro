@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Exam Builder Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+    <!-- Decorative Background Orbs -->
+    <div class="bg-visuals">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+    </div>
+
+    <div id="app">
+        <!-- Home Screen -->
+        <section id="home-screen" class="screen active">
+            <div class="hero">
+                <h1>Exam Builder</h1>
+                <p>Create professional exams in minutes.</p>
+                <button id="start-btn" class="main-btn">Create New Exam</button>
+            </div>
+        </section>
+
+        <!-- Subject Setup Screen -->
+        <section id="setup-screen" class="screen">
+            <div class="card">
+                <h2>Exam Subject</h2>
+                <input type="text" id="subject-input" placeholder="e.g. Mathematics" autocomplete="off">
+                <button id="confirm-subject-btn" class="main-btn">Continue</button>
+            </div>
+        </section>
+
+        <!-- Editor Screen -->
+        <section id="editor-screen" class="screen">
+            <header class="editor-header">
+                <h2 id="display-subject">Subject</h2>
+                <div class="dropdown">
+                    <button id="add-menu-btn" class="add-btn">+ Add</button>
+                    <div id="dropdown-content" class="dropdown-content">
+                        <a href="#" data-type="mcq">MCQs</a>
+                        <a href="#" data-type="short">Short Questions</a>
+                        <a href="#" data-type="long">Long Questions</a>
+                    </div>
+                </div>
+            </header>
+
+            <div id="questions-container"></div>
+            <button id="finish-exam-btn" class="main-btn" style="width: calc(100% - 40px); margin: 20px;">Finish Exam</button>
+        </section>
+
+        <!-- Finish Screen -->
+        <section id="finish-screen" class="screen">
+            <div class="card">
+                <h1>Finish Exam</h1>
+                <p style="margin-bottom: 20px; color: var(--text-light);">Choose your next step</p>
+                <button id="edit-more-btn" class="action-btn" style="margin-bottom: 15px;">Edit More</button>
+                <button id="verify-exam-btn" class="main-btn" style="width: 100%;">Verify Exam</button>
+            </div>
+        </section>
+    </div>
+
+    <script src="sript.js"></script>
+</body>
+</html>
